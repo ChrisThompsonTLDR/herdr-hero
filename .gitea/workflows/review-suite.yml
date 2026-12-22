@@ -14,5 +14,5 @@ jobs:
   ai-review:
     uses: orum/ai-agents/.gitea/workflows/reusable-review-suite.yml@main
     with:
-      mender: true
+      mender: false
     secrets: inherit
